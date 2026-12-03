@@ -181,7 +181,7 @@
       ]
     },
     {
-      "slug": "loosely",
+      "slug": "loosely", "hidden": true,
       "color": "#1282EA",
       "title": "Loosely",
       "type": "UI/UX App Design",
